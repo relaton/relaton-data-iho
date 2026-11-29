@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-iho",
   "workflow": "Crawler",
-  "run_id": "46192291903",
+  "run_id": "46312893677",
   "run_attempt": "1",
-  "source_revision": "8ffa475ea22307cb3da6b2bff2ae3fde388332a2",
+  "source_revision": "11133b63b128f8cbdab14e5c120c1039998c66aa",
   "crawler": "bundle exec ruby crawler.rb",
-  "crawled_at": "2026-11-28T21:35:34Z"
+  "crawled_at": "2026-11-29T21:35:11Z"
 }
