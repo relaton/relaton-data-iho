@@ -1,0 +1,64 @@
+{
+  "counts": {
+    "records_seen": 0,
+    "records_enumerated": 0,
+    "records_skipped": 0,
+    "records_fetched": 0,
+    "records_unchanged": 0,
+    "records_written": 0,
+    "records_failed": 0,
+    "records_unindexed": 0,
+    "records_pruned": 0,
+    "prune_refused": 0,
+    "collisions": 0,
+    "sources_fetched": 0,
+    "files_written": 0
+  },
+  "timings": {},
+  "upstream_errors": {},
+  "lists": {
+    "failed": [],
+    "unindexed": [],
+    "pruned": [],
+    "collisions": []
+  },
+  "lists_truncated": [],
+  "started_at": "2026-12-25T19:15:26+00:00",
+  "finished_at": "2026-12-25T19:15:28+00:00",
+  "duration_seconds": 2.415,
+  "version": 1,
+  "dataset": "iho",
+  "repository": "relaton/relaton-data-iho",
+  "run_id": "51834846212",
+  "source_revision": "e9190c066a5ee1f4a161ad1c1555fde6fc386e5d",
+  "options": {
+    "output": ".",
+    "limit": null,
+    "resume": false,
+    "skip_existing": false,
+    "force": false,
+    "prune": false,
+    "workers": 4,
+    "delay": 0.5,
+    "rows_file": null,
+    "since": null,
+    "index_name": null,
+    "no_index": false,
+    "dry_run": false,
+    "extra": {},
+    "positionals": []
+  },
+  "http": {
+    "requests": 0,
+    "retries": 0,
+    "throttled": 0
+  },
+  "pacing": {
+    "gap": 0.5,
+    "requests": 0,
+    "slept": 0.0,
+    "throttle_rounds": 0,
+    "throttled": 0,
+    "gave_up": false
+  }
+}
