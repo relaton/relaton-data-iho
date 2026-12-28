@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-iho",
   "workflow": "Crawler",
-  "run_id": "52154290323",
+  "run_id": "52285910517",
   "run_attempt": "1",
-  "source_revision": "58685ab5312573895d85591da47aa3211bf904a9",
+  "source_revision": "cc947f34ba4f686f89dbf37dcc073d76f69870ff",
   "crawler": "bundle exec relaton-fetch iho",
-  "crawled_at": "2026-12-27T18:44:46Z"
+  "crawled_at": "2026-12-28T11:35:52Z"
 }
